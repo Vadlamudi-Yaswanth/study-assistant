@@ -1,0 +1,4 @@
+langchain==1.5.2
+langchain-google-genai==4.5.4
+langchain-tavily==0.2.18
+streamlit
